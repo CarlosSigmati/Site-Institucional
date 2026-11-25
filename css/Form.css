@@ -1,92 +1,191 @@
-/*IMAGEM PASSADANDO DA ESQUERDA PARA A DIREITA NO FUNDO DA PAG
-
-.background {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  z-index: -1;
-  animation: moveBackground 10s linear infinite;
-  background-image: url(ti-abre.jpg);
-}
-
-@keyframes moveBackground {
-  0% { background-position: 0 0; }
-  100% { background-position: 100% 100%; }
-}
-*/
-
-/*IMAGEM PASSADANDO DA ESQUERDA PARA A DIREITA NO FUNDO DA PAG
-
-.background {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    z-index: -1;
-    animation: moveBackground 10s linear infinite;
-    background: linear-gradient(45deg, #ff00ff, #00ffff, #00ff00, #ffff00);
-    background-size: 800% 800%;
-  }
-  
-  @keyframes moveBackground {
-    0% { background-position: 0% 0%; }
-    100% { background-position: 100% 100%; }
-  }
-*/
-
-/* colocar uma imagem no centro
-    background-image: url();
-    background-size: cover;
-    background-position: center;
-*/
-
 body{
-  text-align: center;
-  margin: 60px;
-}
-.back{
-  text-decoration: none;
-  border: solid 2px;
-  padding: 10px;
-  width: 50px;
-  border-radius: 10px;
-  color: #000000;
-}
-:hover.back{
-  background-color: rgb(0, 0, 0);
-  color: white;
+background:#0B1120;
+color:#FFF;
+font-family:'Poppins',sans-serif;
 }
 
-  .background {
-    position:fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    z-index: -1;
-    animation: moveBackground 20s linear infinite;
-    background: linear-gradient(to right,rgba(255, 255, 255, 0.795),rgba(255, 255, 255, 0.856),rgba(255, 255, 255, 0.815), #3effdf81, #73f073, #001c3bb4,#002147b4,#002147e3,#002147de,#002147c0,#3effdfbe,rgba(255, 255, 255, 0.719),rgba(255, 255, 255, 0.849),white,white);
-    background-size: 600% 200%;
-  }
-  
-  @keyframes moveBackground {
-    0% { background-position: 0% 0%; }
-    100% { background-position: 100% 0%; }
-  }
-  .formulario{
-    background-color: rgba(255, 255, 255, 0.514);
-    color: rgb(0, 0, 0);
-    width:100%;   
-    padding: 0px;
-    margin: 0px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    border-radius:20px;
-  }
-  form{
-    padding: 50px;
-  }
+header{
+background:
+linear-gradient(
+135deg,
+#0F172A,
+#1E293B
+);
+padding:80px 20px;
+text-align:center;
+border-bottom:1px solid rgba(255,255,255,.1);
+}
+
+header h1{
+font-size:4rem;
+font-weight:800;
+letter-spacing:-2px;
+}
+
+header p{
+color:#CBD5E1;
+margin-top:15px;
+font-size:1.2rem;
+}
+
+.container{
+max-width:1300px;
+margin:auto;
+padding:60px 20px;
+}
+
+.produto{
+display:grid;
+grid-template-columns:1.1fr 1fr;
+gap:50px;
+align-items:center;
+}
+
+.imagem img{
+width:100%;
+border-radius:25px;
+transition:.4s;
+box-shadow:
+0 30px 60px rgba(0,0,0,.5);
+}
+
+.imagem img:hover{
+transform:scale(1.03);
+}
+
+.info{
+background:rgba(255,255,255,.05);
+backdrop-filter:blur(15px);
+border:1px solid rgba(255,255,255,.08);
+border-radius:25px;
+padding:40px;
+}
+
+.info h2{
+font-size:2.5rem;
+margin-bottom:10px;
+}
+
+.preco{
+font-size:4rem;
+font-weight:800;
+color:#00E676;
+margin:20px 0;
+}
+
+.parcelamento{
+color:#CBD5E1;
+margin-bottom:25px;
+}
+
+.especificacoes{
+margin-top:30px;
+}
+
+.especificacoes ul{
+list-style:none;
+}
+
+.especificacoes li{
+padding:12px 0;
+border-bottom:1px solid rgba(255,255,255,.08);
+}
+
+.especificacoes li::before{
+content:"✓";
+color:#00E676;
+margin-right:10px;
+}
+
+.botao-whatsapp{
+display:inline-block;
+margin-top:35px;
+background:linear-gradient(
+135deg,
+#25D366,
+#00C853
+);
+color:white;
+text-decoration:none;
+padding:18px 40px;
+border-radius:12px;
+font-size:18px;
+font-weight:700;
+transition:.3s;
+box-shadow:
+0 10px 30px rgba(37,211,102,.4);
+}
+
+.botao-whatsapp:hover{
+transform:translateY(-4px);
+}
+
+.benchmarks{
+margin-top:35px;
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:15px;
+}
+
+.fps-card{
+background:#111827;
+padding:20px;
+text-align:center;
+border-radius:15px;
+}
+
+.fps-card h3{
+color:#00E676;
+font-size:2rem;
+}
+
+.video{
+margin-top:80px;
+}
+
+.video h2{
+text-align:center;
+margin-bottom:25px;
+font-size:2rem;
+}
+
+.video iframe{
+width:100%;
+height:650px;
+border:none;
+border-radius:25px;
+box-shadow:
+0 20px 50px rgba(0,0,0,.5);
+}
+
+.beneficios{
+margin-top:80px;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.beneficio{
+background:#111827;
+padding:30px;
+border-radius:20px;
+text-align:center;
+transition:.3s;
+}
+
+.beneficio:hover{
+transform:translateY(-5px);
+}
+
+.beneficio h3{
+margin-top:15px;
+margin-bottom:10px;
+}
+
+footer{
+margin-top:80px;
+background:#020617;
+padding:30px;
+text-align:center;
+color:#94A3B8;
+}

@@ -1,0 +1,14 @@
+# Diagnóstico do site institucional SigmaTI
+
+Revisão estática dos arquivos locais em 24/11/2026, incluindo as páginas de produto presentes no diretório de trabalho. A publicação, os destinos externos, a renderização e as métricas de tráfego ainda precisam ser verificados.
+
+| Prioridade | Evidência no repositório | Melhoria recomendada |
+| --- | --- | --- |
+| P0 | Em [Produtos.html](../Produtos.html), os quatro cards têm imagem vazia e apontam para [ProdutoDetalhe.html](../ProdutoDetalhe.html). A ficha mostra um kit RX 580, repete o preço e usa um número diferente do institucional com mensagem sobre RTX 4060. | Dar a cada produto uma ficha correspondente com foto, descrição, preço aprovado e mensagem para o canal comercial confirmado. Validar também as condições de frete e garantia divulgadas no catálogo. |
+| P1 | A [home](../index.html) oferece contato por WhatsApp e abre chamados em um Google Forms. A página [Projetos](../Projects.html) tem um link sem destino e fica fora do menu principal. | Diferenciar orçamento, suporte e produtos na navegação. Conectar o portfólio à home quando os links e as informações estiverem revisados. |
+| P1 | A home começa com um título visual em `h3` e não contém `h1`. O catálogo tem imagens sem texto alternativo. Projetos declara `lang="en"` para conteúdo em português. | Corrigir a hierarquia de títulos, os textos alternativos e o idioma da página. Testar navegação por teclado, foco, contraste e layout em telas estreitas. |
+| P1 | Home e Projetos carregam Google Analytics, a home encaminha ao Google Forms e a ficha incorpora vídeo externo. A revisão dos HTML não identificou um aviso de privacidade. | Mapear dados e serviços de terceiros. Revisar textos, configuração de coleta e retenção com o responsável antes de ampliar a medição. |
+| P2 | O logotipo da home e links do catálogo usam caminhos a partir da raiz. Alguns arquivos em `Img/` ultrapassam 1 MB, incluindo a foto de rack usada no carrossel. Só a home tem descrição nos metadados entre as quatro páginas analisadas. | Validar os caminhos no ambiente de publicação, dimensionar e comprimir imagens usadas nas páginas e escrever títulos e descrições específicos. Medir desempenho antes e depois. |
+| P2 | O [README](../README.md) tem apenas o título, e `npm test` é um placeholder que termina com erro. O [Express](../src/app.js) possui duas rotas `POST /pessoa` e a home usa Forms para chamados. | Documentar como servir o site e tratar o backend como componente separado. Confirmar se a API deve permanecer. Se for usada, corrigir as rotas, aguardar operações no banco, validar entradas e testar respostas com dados fictícios. |
+
+P0 indica o primeiro ponto a resolver para tornar a jornada de compra coerente. P1 cobre navegação, acessibilidade e privacidade. P2 cobre publicação, desempenho e manutenção. A ordem de execução e os critérios de aceite estão no [plano de ação](plano-5w2h.md).

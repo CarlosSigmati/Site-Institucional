@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>SigmaTI Store | Computadores Gamer e Corporativos</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+    --bg:rgba(0,0,0,0.85);
+    --card:#0c1018b6;
+    --primary:#00E676;
+    --secondary:#00C853;
+    --text:#FFFFFF;
+    --muted:#CBD5E1;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:var(--bg);
+    color:var(--text);
+}
+
+header{
+    background:
+    linear-gradient(
+        135deg,
+        rgba(0,0,0,0.85),
+        rgba(30,41,59,.95)
+    );
+    background-size:cover;
+    background-position:center;
+    text-align:center;
+    padding:100px 20px;
+}
+
+header h1{
+    font-size:4rem;
+    font-weight:800;
+}
+
+header p{
+    margin-top:15px;
+    color:var(--muted);
+    font-size:1.2rem;
+}
+
+.vitrine{
+    max-width:1200px;
+    margin:24px auto 0;
+    padding:0 20px;
+}
+
+.vitrine img{
+    display:block;
+    width:100%;
+    height:auto;
+    border-radius:15px;
+}
+
+.vitrine figcaption{
+    margin-top:8px;
+    color:var(--muted);
+    font-size:.875rem;
+}
+
+.busca{
+    max-width:1200px;
+    margin:auto;
+    padding:40px 20px;
+}
+
+.busca input{
+    width:100%;
+    padding:18px;
+    border:none;
+    border-radius:15px;
+    background:rgba(0,0,0,0.85);
+    color:white;
+    font-size:16px;
+    outline-offset:4px;
+}
+
+.busca input:focus{
+    box-shadow:0 0 15px rgba(0,230,118,.4);
+}
+
+.produtos{
+    max-width:1400px;
+    margin:auto;
+    padding:20px;
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(min(100%, 320px),1fr));
+    gap:30px;
+}
+
+.card{
+
+    background:var(--card);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+
+    box-shadow:
+    0 20px 50px rgba(0,0,0,.4);
+}
+
+.card[hidden]{ display:none; }
+
+.voltar{ color:inherit; }
+
+:focus-visible{ outline:3px solid var(--primary); outline-offset:4px; }
+
+.card-body{
+    padding:25px;
+}
+
+.card-body h2{
+    margin-bottom:15px;
+    font-size:1.5rem;
+}
+
+.specs{
+    color:var(--muted);
+    line-height:1.8;
+}
+
+.preco{
+    color:var(--primary);
+    font-size:2rem;
+    font-weight:700;
+    margin:20px 0;
+}
+
+.btn{
+
+    display:block;
+
+    text-align:center;
+
+    text-decoration:none;
+
+    background:
+    linear-gradient(
+        135deg,
+        var(--secondary),
+        var(--primary)
+    );
+
+    color:#071b11;
+
+    padding:15px;
+
+    border-radius:12px;
+
+    font-weight:700;
+
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:scale(1.02);
+}
+
+.destaques{
+
+    max-width:1200px;
+
+    margin:80px auto;
+
+    padding:20px;
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(min(100%, 250px),1fr));
+
+    gap:20px;
+}
+
+.destaque{
+
+    background:var(--card);
+
+    border-radius:15px;
+
+    padding:25px;
+
+    text-align:center;
+
+    border:1px solid rgba(255,255,255,.05);
+}
+
+.destaque h3{
+    color:var(--primary);
+    margin-bottom:10px;
+}
+
+footer{
+
+    margin-top:80px;
+
+    background:rgba(0,0,0,0.85);
+
+    text-align:center;
+
+    padding:30px;
+
+    color:#94A3B8;
+}
+
+@media(max-width:768px){
+
+header h1{
+    font-size:2.5rem;
+}
+
+header p{
+    font-size:1rem;
+}
+
+}
+
+</style>
+
+<script type="module" src="Controle/catalogo.js"></script>
+</head>
+
+<body>
+
+<header>
+
+<a href="index.html" class="voltar">Voltar ao site institucional</a>
+<h1>SigmaTI Store</h1>
+
+<p>
+Computadores Gamer • Workstations • PCs Corporativos
+</p>
+
+</header>
+
+<main>
+<figure class="vitrine">
+    <img src="Img/catalogo-computadores.jpg" width="1280" height="640" alt="Quatro gabinetes de computadores em um estúdio">
+    <figcaption>Imagem ilustrativa. Consulte a equipe sobre o gabinete de cada configuração.</figcaption>
+</figure>
+<section class="busca">
+    <label for="busca-produto">Pesquisar no catálogo</label>
+    <input type="search" id="busca-produto" placeholder="Computador, processador ou placa de vídeo">
+    <p id="sem-resultados" role="status"></p>
+</section>
+<section class="produtos" id="lista-produtos" aria-label="Computadores"></section>
+<noscript>Ative o JavaScript para consultar o catálogo.</noscript>
+<section class="destaques">
+
+<div class="destaque">
+<h3>Frete</h3>
+<p>Consulte as opções de entrega para o seu CEP.</p>
+</div>
+
+<div class="destaque">
+<h3>Garantia e suporte</h3>
+<p>Consulte as condições de garantia e atendimento para o seu equipamento.</p>
+</div>
+
+<div class="destaque">
+<h3>⚡ Alto Desempenho</h3>
+<p>Configurações montadas para máxima performance.</p>
+</div>
+
+<div class="destaque">
+<h3>Montagem</h3>
+<p>Consulte as opções de configuração com a SigmaTI.</p>
+</div>
+
+</section>
+
+</main>
+
+<footer>
+
+© 2026 SigmaTI — Soluções em Tecnologia
+
+</footer>
+
+</body>
+</html>

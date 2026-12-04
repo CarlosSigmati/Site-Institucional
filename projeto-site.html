@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Estudo de caso — Site-Institucional | Carlos Augusto</title><meta name="description" content="Decisões de desenvolvimento do Site-Institucional, projeto público de Carlos Augusto.">
+<link rel="stylesheet" href="css/portfolio.css"></head><body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="header wrap"><a class="brand" href="index.html">Carlos Augusto<span>Desenvolvedor Full Stack</span></a><nav aria-label="Navegação"><a href="index.html#projetos">Projetos</a><a href="index.html#experiencia">Experiência</a><a href="index.html#contato">Contato</a></nav></header>
+<main class="document wrap" id="conteudo">
+<p class="eyebrow">Estudo de caso · Projeto público</p><h1>Site-Institucional</h1><p class="lead">Da apresentação de serviços a um portfólio pessoal, com atenção à navegação, aos dados e à publicação.</p>
+<ul class="tags" aria-label="Tecnologias"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Git</li><li>Vercel</li></ul>
+<section><h2>Contexto</h2><p>O projeto começou como um site institucional. Durante sua evolução, recebeu uma listagem de computadores, fichas e busca. A versão pública atual apresenta minha experiência e os projetos Site-Institucional e PortalSigmaTi.</p></section>
+<section><h2>Minha contribuição</h2><p>Desenvolvi páginas, estilos e a busca no navegador. Organizei os dados usados pela listagem e pelas fichas e adaptei a publicação para um portfólio estático.</p></section>
+<section><h2>Uma fonte de dados para listagem e fichas</h2><p>Os produtos passaram a ser definidos em uma lista compartilhada em JavaScript. Cada ficha é selecionada pelo identificador presente na URL, e a mensagem de contato acompanha o produto escolhido.</p><p>A busca normaliza o texto para permitir consultas sem depender de maiúsculas ou acentos. Termos sem correspondência mostram uma mensagem de resultado vazio.</p><a href="https://github.com/CarlosSigmati/Site-Institucional/blob/main/Controle/catalogo.js">Consultar a implementação da busca</a></section>
+<section><h2>Publicação estática</h2><p>Um script de compilação seleciona os arquivos públicos. HTML, CSS, imagem e recursos do currículo compõem a saída de publicação. Os antigos endereços de produtos redirecionam para a seção de projetos.</p><a href="https://github.com/CarlosSigmati/Site-Institucional/blob/main/scripts/build.mjs">Consultar o script de publicação</a></section>
+<section><h2>Experiência de navegação</h2><p>O portfólio usa seções com títulos semânticos, link para pular ao conteúdo e foco visível. Os detalhes dos projetos usam o elemento nativo details. A composição se adapta ao celular e mantém o retrato e o círculo TV lado a lado.</p></section>
+<section><h2>Verificações</h2><p>A versão inicial do portfólio foi verificada em larguras de 360 e 1280 pixels, com checagem de imagens, âncoras e abertura de detalhes por teclado. As atualizações passam pela compilação e pela revisão da prévia antes de publicar.</p></section>
+<div class="actions"><a class="button" href="https://github.com/CarlosSigmati/Site-Institucional">Explorar o repositório</a><a class="text-link" href="index.html#projetos">Voltar aos projetos</a></div>
+</main><footer class="wrap footer"><span>© 2026 Carlos Augusto</span><a href="index.html">Voltar ao portfólio</a></footer></body></html>

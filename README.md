@@ -10,11 +10,14 @@ Requer Node.js 22.x para preparar a publicação.
 npm run build
 ```
 
-Sirva a pasta `dist/` com um servidor HTTP estático. A página funciona com HTML e CSS, sem instalação das dependências da API.
+Sirva a pasta `dist/` com um servidor HTTP estático. O conteúdo funciona com HTML e CSS. Um pequeno script abre a impressão do currículo; não é necessário instalar as dependências da API.
 
 ## Estrutura
 
 - `index.html` contém o conteúdo do portfólio.
+- `curriculo.html` apresenta o currículo com estilos de impressão e opção de salvar em PDF pelo navegador.
+- `projeto-site.html` apresenta o estudo de caso do Site-Institucional.
+- `Controle/curriculo.js` aciona a impressão.
 - `css/portfolio.css` contém os estilos responsivos e de acessibilidade.
 - `Img/eu.jpg` é a foto utilizada na apresentação.
 - `scripts/build.mjs` copia uma lista explícita de arquivos para `dist/`.

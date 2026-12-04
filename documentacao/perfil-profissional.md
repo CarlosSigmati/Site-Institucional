@@ -1,39 +1,32 @@
-# Textos profissionais de Carlos Augusto
+# Posicionamento profissional
 
-## LinkedIn
+## Título para o LinkedIn
 
-Título sugerido
+Desenvolvedor Full Stack | Laravel e Nuxt.js | Python e Automação | Aplicações internas em TV
 
-Desenvolvedor Full Stack | Aplicações Web e Sistemas Internos
+## Sobre
 
-Descrição da experiência
+Sou desenvolvedor full stack e atuo no desenvolvimento de front-end e back-end de três aplicações internas em uma emissora de TV. Minha experiência inclui Python, Selenium, Pandas, Laravel, Docker, MySQL e Nuxt.js.
 
-Atuo como desenvolvedor full stack em uma emissora de TV, desenvolvendo o front-end e o back-end de três aplicações internas.
+Nos meus projetos públicos, compartilho trabalhos com interfaces web, JavaScript e aplicações com Python e Django. O Site-Institucional apresenta a evolução de um site para meu portfólio pessoal. O PortalSigmaTi reúne funcionalidades de gestão de demandas.
 
-Sobre
+Busco oportunidades como desenvolvedor full stack. Os projetos internos são apresentados de forma genérica para preservar a confidencialidade.
 
-Sou desenvolvedor full stack e atuo com aplicações internas em uma emissora de TV. Nos meus projetos públicos, compartilho experiências com interfaces web, JavaScript e aplicações com Python e Django.
+## Experiência
 
-Meu portfólio apresenta o Site-Institucional e o PortalSigmaTi, com informações sobre minha contribuição e links para os repositórios.
+Desenvolvedor Full Stack — Emissora de TV
+
+Desenvolvimento do front-end e do back-end de três aplicações internas. Experiência com Python, Selenium, Pandas, Laravel, Docker, MySQL e Nuxt.js.
+
+Não adicionar datas, resultados quantitativos, formação ou nome da empresa sem confirmação.
 
 ## Destaques
 
-- Portfólio pessoal, após confirmar o endereço de produção.
-- Site-Institucional — https://github.com/CarlosSigmati/Site-Institucional
-- PortalSigmaTi — https://github.com/CarlosSigmati/PortalSigmaTi
+- [Portfólio](https://carlosaugustorcfilho-navy-rho.vercel.app/)
+- [Currículo](https://carlosaugustorcfilho-navy-rho.vercel.app/curriculo.html)
+- [Site-Institucional](https://github.com/CarlosSigmati/Site-Institucional)
+- [PortalSigmaTi](https://github.com/CarlosSigmati/PortalSigmaTi)
 
-## README proposto para PortalSigmaTi
+## Situação
 
-Portal web desenvolvido com Python e Django. O aplicativo AppHome contém rotas para painel, cadastro, listagem, detalhes, edição e exclusão de demandas.
-
-A estrutura separa rotas, views, formulários e modelos. Consulte ProjetoPortalSigmaTi/AppHome/urls.py para explorar os pontos de entrada.
-
-As instruções de instalação devem ser complementadas após verificar as dependências e configurações do projeto em um ambiente descartável. Este trabalho revisou o código público das rotas, sem executar o portal.
-
-## Verificações do portfólio
-
-- Navegação e imagens verificadas no navegador local.
-- Larguras de 360 e 1280 pixels sem rolagem horizontal.
-- Detalhes de projeto operáveis por teclado.
-- Nenhum erro de console observado.
-- Pacote público limitado a index.html, css/portfolio.css e Img/eu.jpg.
+Textos preparados para atualização manual do LinkedIn. Nenhuma alteração de perfil ou candidatura foi enviada.

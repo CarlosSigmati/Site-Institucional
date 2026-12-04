@@ -1,0 +1,23 @@
+{
+  "framework": null,
+  "installCommand": "",
+  "buildCommand": "node scripts/build.mjs",
+  "outputDirectory": "dist",
+  "redirects": [
+    {
+      "source": "/Projects.html",
+      "destination": "/#projetos",
+      "permanent": true
+    },
+    {
+      "source": "/Produtos.html",
+      "destination": "/#projetos",
+      "permanent": true
+    },
+    {
+      "source": "/ProdutoDetalhe.html",
+      "destination": "/#projetos",
+      "permanent": true
+    }
+  ]
+}

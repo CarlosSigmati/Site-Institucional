@@ -2,11 +2,11 @@
 
 ## Título para o LinkedIn
 
-Desenvolvedor Full Stack | Laravel e Nuxt.js | Python e Automação | Aplicações internas em TV
+Desenvolvedor Full Stack | Laravel e Nuxt.js | Python e Automação | Alocado na TV TEM
 
 ## Sobre
 
-Sou desenvolvedor full stack e atuo no desenvolvimento de front-end e back-end de três aplicações internas em uma emissora de TV. Minha experiência inclui Python, Selenium, Pandas, Laravel, Docker, MySQL e Nuxt.js.
+Sou desenvolvedor full stack alocado na TV TEM e atuo no desenvolvimento de front-end e back-end de três aplicações internas. Minha experiência inclui Python, Selenium, Pandas, Laravel, Docker, MySQL e Nuxt.js.
 
 Nos meus projetos públicos, compartilho trabalhos com interfaces web, JavaScript e aplicações com Python e Django. O Site-Institucional apresenta a evolução de um site para meu portfólio pessoal. O PortalSigmaTi reúne funcionalidades de gestão de demandas.
 
@@ -14,11 +14,11 @@ Busco oportunidades como desenvolvedor full stack. Os projetos internos são apr
 
 ## Experiência
 
-Desenvolvedor Full Stack — Emissora de TV
+Desenvolvedor Full Stack — Alocado na TV TEM
 
 Desenvolvimento do front-end e do back-end de três aplicações internas. Experiência com Python, Selenium, Pandas, Laravel, Docker, MySQL e Nuxt.js.
 
-Não adicionar datas, resultados quantitativos, formação ou nome da empresa sem confirmação.
+A identificação TV TEM foi autorizada pelo responsável. Não inferir vínculo empregatício direto nem adicionar datas, resultados quantitativos ou formação sem confirmação.
 
 ## Destaques
 

@@ -14,7 +14,7 @@ nav a:hover { text-decoration:underline; }
 .hero { display:grid; grid-template-columns:1.25fr .75fr; align-items:center; gap:90px; padding-block:80px 100px; }
 .eyebrow { font-size:.8rem; text-transform:uppercase; letter-spacing:.12em; font-weight:600; color:var(--green); margin:0 0 18px; }
 h1,h2,h3,p { margin-top:0; }
-h1 { font-size:clamp(3.4rem,6.5vw,6rem); letter-spacing:-.065em; line-height:1.05; font-weight:500; margin-bottom:28px; }
+h1 { font-size:clamp(2.6rem,5vw,4.6rem); letter-spacing:-.065em; line-height:1.05; font-weight:500; margin-bottom:28px; }
 h1 em { font-family:Georgia,serif; font-weight:400; color:var(--green); }
 .intro { max-width:560px; font-size:1.18rem; color:var(--muted); }
 .actions { display:flex; gap:28px; align-items:center; flex-wrap:wrap; margin-top:30px; }
@@ -22,7 +22,9 @@ h1 em { font-family:Georgia,serif; font-weight:400; color:var(--green); }
 .button:hover { background:#173f31; }
 .text-link { font-weight:600; }
 .portrait { margin:0; }
-.portrait img { width:100%; height:auto; display:block; border-radius:120px 120px 8px 8px; filter:saturate(.7); }
+.portrait-circles { display:flex; align-items:center; gap:14px; }
+.portrait img { width:calc(74% - 7px); height:auto; aspect-ratio:1; object-fit:cover; display:block; border-radius:50%; filter:saturate(.7); }
+.tv-circle { width:calc(26% - 7px); aspect-ratio:1; flex-shrink:0; border-radius:50%; display:grid; place-items:center; background:var(--green); color:#fff; font-weight:700; font-size:clamp(1rem,2vw,1.5rem); }
 .portrait figcaption { color:var(--muted); margin-top:12px; font-size:.8rem; }
 .section { padding-block:70px; }
 .section-heading { display:flex; justify-content:space-between; gap:40px; align-items:end; border-top:1px solid var(--line); padding-top:50px; }
